@@ -29,4 +29,4 @@ Get both files from the [latest release](../../releases/latest).
 
 ## Songs made with it
 
-*Song of Imaehir* (a Ptormyk dance) and *Darkest Sun* (a Shentz lament), both from the world of Varif. The melody in `examples/imaehir.py` is its author's own: learn from the arrangement, but please don't reuse the tune.
+*Song of Imaehir* and *Darkest Sun*. The melody in `examples/imaehir.py` is its author's own: learn from the arrangement, but please don't reuse the tune.
