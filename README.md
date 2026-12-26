@@ -1,6 +1,7 @@
 # Hum to song
 
 Hum a tune, get its notes and tempo, and turn it into a full, editable song in [SoundCraft](https://github.com/storytold/soundcraft) with Claude.
+The app is general purpose, but the skill is pretty tailored to my specific use case so you may need to tinker with it a bit to get your desired output.
 
 | Folder | What it is |
 |---|---|
