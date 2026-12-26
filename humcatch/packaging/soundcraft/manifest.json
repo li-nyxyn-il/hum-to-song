@@ -1,0 +1,16 @@
+{
+  "manifest_version": "0.3",
+  "name": "soundcraft-window",
+  "display_name": "SoundCraft",
+  "version": "0.1.3",
+  "description": "Lets Claude work in a SoundCraft window: tracks, MIDI, mixing, import and bounce.",
+  "long_description": "Uses the connector that ships with SoundCraft, and opens a SoundCraft window that accepts it when none is open. Expects SoundCraft in C:\\Program Files\\ArtCraft\\SoundCraft.",
+  "author": {"name": "Casimir"},
+  "server": {
+    "type": "binary",
+    "entry_point": "server/humcatch-cli.exe",
+    "mcp_config": {"command": "${__dirname}/server/humcatch-cli.exe", "args": ["soundcraft"], "env": {}}
+  },
+  "tools_generated": true,
+  "compatibility": {"platforms": ["win32"]}
+}

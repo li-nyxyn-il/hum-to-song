@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.3",
+  "name": "humcatch",
+  "display_name": "Humcatch",
+  "version": "0.1.3",
+  "description": "Hum a tune; Claude gets its notes, tempo and a MIDI file.",
+  "icon": "icon.png",
+  "author": {"name": "Casimir"},
+  "server": {
+    "type": "binary",
+    "entry_point": "server/humcatch-cli.exe",
+    "mcp_config": {"command": "${__dirname}/server/humcatch-cli.exe", "args": ["mcp"], "env": {}}
+  },
+  "tools": [
+    {"name": "listen", "description": "Record a hum and return the tune"},
+    {"name": "transcribe", "description": "Turn a recording into a tune"},
+    {"name": "list_tunes", "description": "List saved tunes"},
+    {"name": "get_tune", "description": "Get one saved tune"},
+    {"name": "change_tune", "description": "Correct the tempo, snap or notes"},
+    {"name": "export_midi", "description": "Copy a tune's MIDI file"}
+  ],
+  "compatibility": {"platforms": ["win32"]}
+}
