@@ -1,6 +1,9 @@
 """Song of Imaehir: a worked example of a full arrangement. The melody is its author's own: learn from the
 structure and the technique, but don't reuse the tune.
 
+Music (melody and arrangement): (c) 2026 Casimir Quinn, CC BY-NC-ND 4.0,
+https://creativecommons.org/licenses/by-nc-nd/4.0/. The programming here is MIT or Apache-2.0.
+
 It came from a hummed verse with no chords, bar lines or steady pitch. Humcatch and phrases.py gave the
 short-long lilt (6/8), 14 notes to a line, and the form A A B B A A. The style asked for was Synaulia:
 reconstructed ancient Roman music, so drones, pipes, lyre and frame drum rather than chords and a kit.

@@ -30,3 +30,10 @@ Get both files from the [latest release](../../releases/latest).
 ## Songs made with it
 
 *Song of Imaehir* and *Darkest Sun*. The melody in `examples/imaehir.py` is its author's own: learn from the arrangement, but please don't reuse the tune.
+
+## License
+
+- **The code**, including the sounds in `sounds/`: [MIT](LICENSE-MIT) or [Apache 2.0](LICENSE-APACHE), whichever you prefer. Use it, change it and share it, for anything.
+- **The music**: the melody and arrangement of *Song of Imaehir* in `skill/hum-to-song/examples/imaehir.py` are © 2026 Casimir Quinn, under [CC BY-NC-ND 4.0](LICENSE-MUSIC). You may share them unchanged, with credit, for non-commercial use. The programming in that file is under the code license.
+
+Songs you make with these tools are yours.
